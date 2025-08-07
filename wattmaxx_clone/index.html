@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WattMaxx – Professional Solar Panel Cleaning & Maintenance</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Poppins',sans-serif;}
+    /* Gradient brand text */
+    .gradient-text{background:linear-gradient(90deg,#06b6d4 0%,#22c55e 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    /* Hero pattern */
+    .hero-pattern{background-image:url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1780&q=80');background-size:cover;background-position:center;}
+  </style>
+</head>
+<body class="text-gray-800">
+  <!-- Header -->
+  <header class="fixed z-50 top-0 left-0 w-full backdrop-blur-md bg-white/70 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+      <a href="#home" class="text-2xl font-bold gradient-text">WattMaxx</a>
+      <nav>
+        <button id="menuBtn" class="md:hidden text-gray-700 focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5m-16.5 5.25h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+        <ul id="navLinks" class="hidden md:flex space-x-8 text-sm font-medium">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- Mobile drawer -->
+    <ul id="mobileMenu" class="md:hidden hidden flex-col gap-4 px-6 pb-6 bg-white shadow-lg">
+      <li><a href="#home" class="nav-link block py-2">Home</a></li>
+      <li><a href="#services" class="nav-link block py-2">Services</a></li>
+      <li><a href="#about" class="nav-link block py-2">About</a></li>
+      <li><a href="#contact" class="nav-link block py-2">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero-pattern min-h-screen flex items-center justify-center pt-24 pb-12">
+    <div class="text-center max-w-3xl mx-auto px-4">
+      <h1 class="text-5xl md:text-6xl font-extrabold text-white drop-shadow-lg">Brighten your <span class="gradient-text">Solar Future</span> with WattMaxx</h1>
+      <p class="mt-6 text-lg md:text-xl text-white/90">Professional solar panel cleaning & comprehensive maintenance solutions ensuring maximum energy output and longevity of your solar investment.</p>
+      <a href="#contact" class="mt-8 inline-block px-8 py-3 rounded-full bg-cyan-500 hover:bg-cyan-600 text-white font-medium shadow-lg transition">Book a Service</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 bg-gradient-to-br from-sky-50 via-white to-green-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-center text-4xl font-bold mb-4">Our Services</h2>
+      <p class="text-center text-lg text-gray-600 mb-12">Comprehensive care for residential, commercial & industrial solar installations.</p>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Service Card -->
+        <div class="group p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-cyan-500 text-white mb-4 group-hover:rotate-6 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l3 8 4-16 3 8h4"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Solar Panel Cleaning</h3>
+          <p class="text-gray-600">Eco-friendly cleaning process removes dirt & debris increasing efficiency up to 30%.</p>
+        </div>
+        <!-- Service Card -->
+        <div class="group p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-green-500 text-white mb-4 group-hover:rotate-6 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Preventive Maintenance</h3>
+          <p class="text-gray-600">Regular inspections & performance checks safeguard your system and warranty.</p>
+        </div>
+        <!-- Service Card -->
+        <div class="group p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-amber-500 text-white mb-4 group-hover:rotate-6 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6"/><path d="M12 4v4"/><path d="M4 12h4"/><path d="M16 12h4"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Annual Maintenance Contract (AMC)</h3>
+          <p class="text-gray-600">Hassle-free yearly plan covering cleaning, health-check & prompt technical support.</p>
+        </div>
+        <!-- Service Card -->
+        <div class="group p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-purple-500 text-white mb-4 group-hover:rotate-6 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2V9"/><path d="M18 14h1a2 2 0 0 0 2-2V9"/><path d="M2 2l20 20"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Breakdown Support</h3>
+          <p class="text-gray-600">On-demand troubleshooting & quick repairs to minimize downtime.</p>
+        </div>
+        <!-- Service Card -->
+        <div class="group p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-lg transition">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-rose-500 text-white mb-4 group-hover:rotate-6 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9-9 4 4"/><path d="M10 13l-3 3"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Performance Audit</h3>
+          <p class="text-gray-600">Data-driven analysis to optimize energy yield & ROI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-10">
+      <img src="https://images.unsplash.com/photo-1584270354949-1e42641d7e98?auto=format&fit=crop&w=500&q=80" alt="Cleaning panels" class="w-full md:w-1/2 rounded-lg shadow-lg">
+      <div class="md:w-1/2">
+        <h2 class="text-4xl font-bold mb-4">With WattMaxx Cleantech</h2>
+        <p class="text-lg text-gray-600 leading-relaxed mb-6">We are India’s leading solar panel cleaning & maintenance experts, delivering reliable, safe & sustainable solutions for homes and businesses alike. Our certified professionals leverage advanced water-saving technology & industry best practices to unlock the full potential of your solar assets.</p>
+        <ul class="space-y-3">
+          <li class="flex items-start"><span class="text-green-500 mt-1 mr-2">✓</span> Proven efficiency improvement of up to 30%</li>
+          <li class="flex items-start"><span class="text-green-500 mt-1 mr-2">✓</span> Pan-India service network & quick response</li>
+          <li class="flex items-start"><span class="text-green-500 mt-1 mr-2">✓</span> Eco-friendly & scratch-free cleaning process</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl font-bold text-center mb-4">What Our Customers Say</h2>
+      <p class="text-center text-lg text-gray-600 mb-12">Thousands of satisfied clients trust WattMaxx for their solar maintenance needs.</p>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Testimonial -->
+        <div class="p-6 bg-white rounded-xl shadow-md border border-gray-100">
+          <p class="text-gray-600 mb-4">“Professional & punctual team. My panels look brand new and output has noticeably increased.”</p>
+          <h4 class="font-semibold text-gray-800">Rahul Sharma</h4>
+          <span class="text-sm text-gray-500">Pune, Maharashtra</span>
+        </div>
+        <!-- Testimonial -->
+        <div class="p-6 bg-white rounded-xl shadow-md border border-gray-100">
+          <p class="text-gray-600 mb-4">“Their AMC keeps my rooftop system running flawlessly throughout the year. Highly recommended!”</p>
+          <h4 class="font-semibold text-gray-800">Amit Patel</h4>
+          <span class="text-sm text-gray-500">Ahmedabad, Gujarat</span>
+        </div>
+        <!-- Testimonial -->
+        <div class="p-6 bg-white rounded-xl shadow-md border border-gray-100">
+          <p class="text-gray-600 mb-4">“Great service & support. The team explained every step and delivered beyond expectations.”</p>
+          <h4 class="font-semibold text-gray-800">Sneha Verma</h4>
+          <span class="text-sm text-gray-500">Delhi NCR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gradient-to-br from-green-50 via-white to-sky-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl font-bold text-center mb-4">Get In Touch</h2>
+      <p class="text-center text-lg text-gray-600 mb-12">Ready to maximize your solar output? We’d love to hear from you!</p>
+      <div class="grid gap-8 md:grid-cols-2">
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Contact Details</h3>
+          <p class="text-gray-600">WattMaxx Cleantech Pvt. Ltd.</p>
+          <p class="text-gray-600">123 Clean Energy Park, Sector 15</p>
+          <p class="text-gray-600 mb-4">Gurgaon, Haryana 122001</p>
+          <p class="text-gray-600"><strong>Email:</strong> info@wattmaxx.in</p>
+          <p class="text-gray-600"><strong>Phone:</strong> +91&nbsp;98765&nbsp;43210</p>
+        </div>
+        <form action="#" class="space-y-4">
+          <div class="grid md:grid-cols-2 gap-4">
+            <input type="text" placeholder="Full name" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500" required>
+            <input type="email" placeholder="Email address" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500" required>
+          </div>
+          <input type="text" placeholder="Phone number" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          <textarea rows="5" placeholder="How can we help you?" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+          <button type="submit" class="px-8 py-3 rounded-lg bg-cyan-500 hover:bg-cyan-600 text-white font-medium shadow-lg transition">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-8 md:grid-cols-3">
+      <div>
+        <a href="#home" class="text-2xl font-bold gradient-text">WattMaxx</a>
+        <p class="mt-4 text-sm leading-relaxed">Leading solar panel cleaning & maintenance company, ensuring optimal performance and longevity of your solar energy systems.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-gray-100 mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#services" class="hover:text-cyan-400">Services</a></li>
+          <li><a href="#about" class="hover:text-cyan-400">About Us</a></li>
+          <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-gray-100 mb-4">Contact</h4>
+        <p class="text-sm">info@wattmaxx.in</p>
+        <p class="text-sm">+91&nbsp;98765&nbsp;43210</p>
+      </div>
+    </div>
+    <div class="mt-8 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+      © <span id="year"></span> WattMaxx Cleantech Pvt. Ltd. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    // Close mobile nav when link is clicked
+    document.querySelectorAll('#mobileMenu .nav-link').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
