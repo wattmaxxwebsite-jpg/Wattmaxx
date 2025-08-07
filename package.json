@@ -1,0 +1,36 @@
+{
+  "name": "wattmaxx-energy-website",
+  "version": "1.0.0",
+  "description": "Modern responsive website for WattMaxx Energy - renewable energy solutions company",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "live-server --port=8000 --open=/",
+    "build": "echo 'No build process needed - static HTML/CSS/JS'",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "renewable-energy",
+    "solar-panels",
+    "energy-storage",
+    "green-energy",
+    "website",
+    "responsive",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "WattMaxx Energy",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/wattmaxx-energy-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/wattmaxx-energy-website/issues"
+  },
+  "homepage": "https://github.com/your-username/wattmaxx-energy-website#readme"
+}
